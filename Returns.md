@@ -18,4 +18,19 @@ In general, returns give birth to a refund (either in cash or other type of tran
 In general, the amount to be refunded is just the order-item amount. 
 
 # Returns at the data model level
-A return will be traited as another type of operation that can happen during a session, completely different from an order. The return record will just hold a reference of the order-item being returned and the payment record that realizes the refund (which consists of one or several transactions)
+A return will be treated as another type of operation that can happen during a session, completely different from an order. The return record will just hold (apart from the datetime, user, return reason, etc) a reference of the order-item being returned and the payment record that realizes the refund (which can consist of one or several transactions of different types).
+
+In order to find out the total amount made during a session (or during several sessions) we will: 
+1) add up all the orders' payments
+2) substract each return payment occurred during the period of time
+Once a session is closed the total amount made is fixed (if any of the items selled during the session is returned afterwards that will be taken into account in the session occurring). The only thing that can alter this amount is in case of a cancellation of operation (in this case everything will be done to have the same situation as if the operation cancelled had not existed)
+
+VERY IMPORTANT: when entering a return of an order-item in the system, the first thing to do is to check out that the order-item was not already returned before! (--> either the order-item is flagged at return time or we check for an existing return affecting the order-item which seems less efficient)
+
+Flow of events: 
+1) Customer arrives with the item to be returned + sale ticket
+2) POS operator scans sale ticket order, then selects by hand the order-item to be returned (up to him/her to check that all is correct, that every item of a pack is returned, etc)
+3) The system checks whether the selected order-item is already returned (in that case it doesn't allow to continue the operation and allows to check the corresponding return operation)
+4) A new return record is created linked to the session and linked to the order-item
+5) A payment is created linked to the return record and the POS operator 
+
