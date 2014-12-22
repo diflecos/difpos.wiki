@@ -10,7 +10,7 @@ Orders are composed of order-items. Each order-item may be:
 # Intervinients
 Each order has several intervinients (that can either be persons or companies): 
 - customer
-- seller --> the company associated with the store
+- supplier --> the company associated with the store
 - carrier --> not always
 
 # Invoice and Delivery Note
