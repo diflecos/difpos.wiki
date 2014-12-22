@@ -1,0 +1,2 @@
+# Transactions
+Each order has a one or several payments associated. Each payment consists of one or several transactions (of the same or differentes types: cash, credit card, bank transfer, direct debit, etc, etc). 
