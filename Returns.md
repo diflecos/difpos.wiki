@@ -33,4 +33,5 @@ Flow of events:
 3) The system checks whether the selected order-item is already returned (in that case it doesn't allow to continue the operation and allows to check the corresponding return operation)
 4) A new return record is created linked to the session and linked to the order-item
 5) A payment is created linked to the return record and the POS operator 
-
+6) the item(s) returned must be made available for selling again
+7) a new ticket for the order (without the returned items) must be printed out for the customer and the old ticket destroyed
