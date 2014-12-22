@@ -14,7 +14,6 @@ Each order has several intervinients (that can either be persons or companies):
 
 Each order has one and only one invoice (with the intervinients defined above) and one or several delivery notes
 
-# Payments
-Each order has a one or several payments associated. Each payment consists of one or several transactions (of the same or differentes types). 
+
 
 
