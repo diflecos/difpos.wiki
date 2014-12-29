@@ -8,6 +8,11 @@ In order for these returns to be made some rules must apply:
 - the return must be made during a pre-specified period of time 
 - the order ticket must be presented
 
+The general rules to apply for returns are:
+- returns are carried out at order-item level --> only an order-item as a whole (with all the items and discounts that are contained) can be returned 
+- the refund amount is the order-item price
+- the cashier takes the responsability to check that all the items belonging to an order-item are returned, to check the condition of those items, to decide whether the item was initially damaged or not and whether to give back the money, a coupon, etc. 
+
 # Refund amount
 In general, returns give birth to a refund (either in cash or other type of transaction or a coupon). In order to find out the exact amount to be refunded several rules apply: 
 - if the item is part of a pack, then the pack as a whole must be returned and the amount to refund is the pack's price
