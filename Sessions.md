@@ -1,6 +1,6 @@
 # Intro
 The session groups together a bunch of operations carried out by a cashier during a period of time. The main goals of the session are: 
-- checking whether the cashier did well or not (cash management above all)
+- checking whether the cashier did well or not (cash management above all: initial/end cash counts, end session cash vs init next session cash verification, etc)
 - finding out the economical result of the session
 
 # Types of operations 
