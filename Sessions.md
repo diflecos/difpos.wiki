@@ -7,6 +7,7 @@ The session groups together a bunch of operations carried out by a cashier durin
 There are several types of operations that can happen during a session: 
 - sales --> orders
 - returns of order-items
+- reservations
 - cash ins/outs
 - session comments
 - etc
@@ -16,3 +17,13 @@ Usually the economic result of the session will be positive since very likely th
 
 Can the economic results of the sessions be used to find out the economic result of the store during a period or is it better to find out directly from the tables of orders, returns, etc, etc?  Yes, since sessions make for partial results they should be fine to find out integrated results. However, it seems better the second option and to show the results disaggregated (total of orders, total of returns, total of money ins, total of money outs, etc)
 
+# Cancellation of session operations
+Each type of operation that can happen in a session can be cancelled afterwards. The meaning of this cancellation is that it was recorded on error for whatever reason, so the result of cancelling the operation should be as if it never existed. That means that in the event of a cancellation we must tweak everything to undo the changes introduced initially by the operation. For example: 
+- if a sale is cancelled the economical result of the session must be changed to reflect it. The items of the sale that were marked down as *sold* must now be left as *unsold*, the payment and the trx's linked to it must now be invalidated, etc, etc
+- if a reservation is cancelled the associated items must now be made again available for sale, the reservation payment undone, etc, etc
+
+Who can cancel an operation? A user can cancel an operation realized during the session. In any other case it must be an admin -->  puede que un responsable de tienda también debiera poder hacerlo...
+
+What does it involve at DB level to make a cancellation? The operation (sale, reservation, return, etc) and the payment must have a cancelled flag that will be activated
+
+Can a cancellation be undone? Yes, if a user can cancel he/she should be able to undo the cancellation
