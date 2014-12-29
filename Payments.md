@@ -1,5 +1,23 @@
+# Payments
+Each order/reservation/etc has a payment associated. When the amount of the payment is equal to the amount of the sale/reservation/etc then we flag the sale as paid=TRUE. Each payment consists of one or several transactions (of the same or differentes types: cash, credit card, bank transfer, direct debit, etc, etc). 
+
 # Transactions (trx)
-Each order has a payment associated. Each payment consists of one or several transactions (of the same or differentes types: cash, credit card, bank transfer, direct debit, etc, etc). 
+A trx is a movement of money from one intervinient to another. It can be of several types (paypal, bank transfer, cash, etc). All the transations present the following common fields and some extra fields that will only be filled out depending on the trx type: 
+- payment_id --> the payment to which it is linked
+- trx_type --> enum(paypal, cash, direct debit, etc)
+- flow_direction --> in/out  (to be codified either with the intervinients or with the sign of the amount)
+- amount and currency_id
+- effective_on
+- rejected flag + reject_reason
+
+Depending on the value of trx_type we can have other fields filled out: 
+- trx_nbr (for credit cards, bank transfers, direct_debits, etc)
+- card_id (for credit cards)
+- identifiant (for electronic payments)
+- electronic_payment_type (for electronic payments)
+- coupon_id
+- check_id and bank (for cheques)
+- etc, etc
 
 A transaction may be rejected for several reasons: 
 - a credit card or a direct debit trx's both can be rejected by the user 30 days after the payment
