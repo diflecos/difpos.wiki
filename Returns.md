@@ -22,6 +22,8 @@ In general, returns give birth to a refund (either in cash or other type of tran
 
 In general, the amount to be refunded is just the order-item amount. 
 
+The refund must be handled at the DB level as a new payment (this time it is the store who pays to the customer) with the transaction(s) associated. Thus, if a customer paid by cash something and five minutes later he comes back, returns it and we give it back the money that should be handled as two different cash trx's instead of just cancelling the first one.
+
 # Returns at the data model level
 A return will be treated as another type of operation that can happen during a session, completely different from an order. The return record will just hold (apart from the datetime, user, return reason, etc) a reference of the order-item being returned and the payment record that realizes the refund (which can consist of one or several transactions of different types).
 
