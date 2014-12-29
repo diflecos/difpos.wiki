@@ -8,3 +8,9 @@ A transaction may be rejected for several reasons:
 - a cash payment can be rejected because the bill is found out to be false afterwards
 - etc, etc
 
+When a trx is rejected (only admin or store manager)
+1) the rejected flag must be set to TRUE
+2) a rejection reason must be filled out 
+3) the payment to which is linked should be decremented by the amount of the trx
+4) the order/reservation linked to the payment should be marked as not payed  -->   in case of return/refund/etc the system should warn or even inhibit the operation
+5) the session linked to the order must be marked as KO
