@@ -6,6 +6,7 @@ La oferta o promoción es el gancho que se utiliza para que el cliente compre al
 
 Las ofertas pueden existir a varios niveles: 
 - item (por ejemplo un artículo concreto con tara puede tener un 50% de oferta)
+- cantidad de items (por ejemplo, por cada 100 items que te lleves te bajamos el precio de cada uno en 2eur)
 - variant (los ipods de color verde 5eur más baratos)
 - product (ipods al 10%)
 - categoría (todos los gadgets 5eur de oferta)
