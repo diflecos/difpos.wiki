@@ -12,3 +12,10 @@ La consulta de reserva tendrá varias opciones:
 - Modificar datos de cliente
 
 - Añadir commentarios
+
+Una reserva puede tener varios estados:  Available, Redeemed, Rolledback, Cancelled (la cancelación habrá que ver cómo se implementa exactamente para todas las operaciones)
+
+A nivel de la contabilidad de la sessión:
+- el pago de la reserva deberíamos contarlo como dentro de la sesión
+- cuando se formaliza la reserva, solo deberíamos contar en esa sesión el pago complementario que se ha hecho 
+- lo más fácil para ver lo que se ha hecho o no durante una sesión a nivel de dinero es simplemente contabilizar los pagos (o las trx??) efectuadas durante la session...  (no está claro) en lugar de contabilizar los totales de las operaciones formalizadas durante esa session (o sea, no podemos simplemente sumar los totales de las orders de una sesión porque puede ser que una orden haya sido parcialmente pagada y contabilizada anteriormente...) --> ver todo esto en detalle en el contexto de las sesiones
