@@ -1,4 +1,4 @@
-Las reservas las consideramos como un tipo más de operación que se puede efectuar dentro de una sesión. 
+Las reservas las consideramos como un tipo más de operación que se puede efectuar dentro de una sesión. Lo que realmente identifica a una reserva respecto a una venta formal es que el pago no está complemente saldado (si alguien compra algo, lo paga totalmente y nos pide que se lo "reservemos", eso no es una reserva como tal para el sistema!)
 
 Para simplificar lo más fácil es que las reservas sólo se puedan hacer sobre un item concreto, no sobre un pedido. Si una persona quiere reservar varios artículos tiene que abonar una cantidad por cada uno y se le dará un ticket por cada uno con el QR para localizar cada reserva, los datos del pago efectuado y la fecha limite que tiene. La reserva actúa registrando un pago parcial del artículo y bloqueándolo para la venta hasta una fecha límite. La reserva estará asociada a un cliente. La localización del artículo reservado no se guarda en ningún sitio salvo en el propio artículo. 
 
