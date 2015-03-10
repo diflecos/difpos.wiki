@@ -6,11 +6,11 @@ El payment simplemente actúa como agrupador de varias trx y como enlace con el 
 # Transactions (trx)
 A trx is a movement of money from one intervinient to another. It can be of several types (paypal, bank transfer, cash, etc). All the transations present the following common fields and some extra fields that will only be filled out depending on the trx type: 
 - payment_id --> the payment to which it is linked
-- trx_type --> enum(paypal, cash, direct debit, etc)
+- type --> enum(paypal, cash, direct debit, etc)
 - flow_direction --> in/out  (to be codified either with the intervinients or with the sign of the amount)
 - amount and currency_id
 - effective_on
-- rejected flag + reject_reason
+- is_rejected flag + reject_reason
 
 Depending on the value of trx_type we can have other fields filled out: 
 - trx_nbr (for credit cards, bank transfers, direct_debits, etc)
