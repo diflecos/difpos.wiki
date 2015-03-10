@@ -1,6 +1,8 @@
 # Payments
 Each order/reservation/etc has a payment associated. When the amount of the payment is equal to the amount of the sale/reservation/etc then we flag the sale as paid=TRUE. Each payment consists of one or several transactions (of the same or differentes types: cash, credit card, bank transfer, direct debit, etc, etc). 
 
+El payment simplemente actúa como agrupador de varias trx y como enlace con el order o reserve al que están asociados.
+
 # Transactions (trx)
 A trx is a movement of money from one intervinient to another. It can be of several types (paypal, bank transfer, cash, etc). All the transations present the following common fields and some extra fields that will only be filled out depending on the trx type: 
 - payment_id --> the payment to which it is linked
