@@ -15,7 +15,7 @@ Depending on the value of trx_type we can have other fields filled out:
 - card_id (for credit cards)
 - identifiant (for electronic payments)
 - electronic_payment_type (for electronic payments)
-- coupon_id
+- coupon_id --> este igual ya no, ya que lo vamos a considerar como un descuento aplicable a una persona
 - check_id and bank (for cheques)
 - etc, etc
 
