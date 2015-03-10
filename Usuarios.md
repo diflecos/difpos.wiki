@@ -6,10 +6,10 @@ El owner básicamente debería ser un usuario con perfil admin pero ese perfil �
 
 # Perfiles
 A priori deberían existir al menos:
-SuperAdmin --> uno o varios, pueden cambiar todo absolutamente
-SuperAudit --> tienen acceso a toda la info pero no pueden modificar nada en absoluto --> seguro que esto tiene utilidad??
-BusinessAdmin --> Controlan un business (o varios si encontramos la forma de asociarlos a varios)
-BusinessAudit --> Tienen acceso a toda la info de un business pero no pueden modificarla
-Logistician
-Cashier
-??  --> seguro que necesitamos muchos más...
+- SuperAdmin --> uno o varios, pueden cambiar todo absolutamente
+- SuperAudit --> tienen acceso a toda la info pero no pueden modificar nada en absoluto --> seguro que esto tiene utilidad??
+- BusinessAdmin --> Controlan un business (o varios si encontramos la forma de asociarlos a varios)
+- BusinessAudit --> Tienen acceso a toda la info de un business pero no pueden modificarla
+- Logistician
+- Cashier
+- ??  --> seguro que necesitamos muchos más...
