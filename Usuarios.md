@@ -11,5 +11,6 @@ A priori deberían existir al menos:
 - BusinessAdmin --> Controlan un business (o varios si encontramos la forma de asociarlos a varios)
 - BusinessAudit --> Tienen acceso a toda la info de un business pero no pueden modificarla
 - Logistician
+- StoreManager  --> es necesario crear un vice-StoreManager supeditado al principal? o nos vale con que el segundo responsable de tienda tenga a su vez el mismo perfil de StoreManager que el primero?  Aquí el problema viene sobre todo de que el vice haga cambios sin notificar (sea por error o a mala leche) que puedan influir en la info o el control que tenga el principal 
 - Cashier
 - ??  --> seguro que necesitamos muchos más...
