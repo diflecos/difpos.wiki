@@ -11,6 +11,7 @@ Las ofertas pueden existir a varios niveles:
 - order (cualquier pedido superior a 50eur le aplicamos un 10%)
 - tienda (dia de la madre, todo con un 5% o liquidacion, todo al 50%)
 - brand (black friday, todo a 25%)
+- persona --> en este caso estaríamos hablando de un coupon
 
 Una oferta en ppio no debería poder existir al nivel de item porque no merece la pena el esfuerzo de implementarlo --> los únicos casos que se me ocurren que puedan utilizar esta característica es el descuento por tara o por última unidad/es de algo --> pero en este caso parece más lógico que la vendedora introduzca un descuento a mano y ya, de qué sirve planificarlo como oferta de antemano?
 
