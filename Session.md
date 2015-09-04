@@ -9,8 +9,9 @@ There are several types of operations that can happen during a session:
 - returns of order-items
 - reservations
 - cash ins/outs
-- session comments
-- etc
+
+Session comments, cash checks at any time (begin/end for example), etc are explicitly not considered as operations! Even though they may be used to check the economic result of the session they do not share the same fields in database. 
+
 
 # Economic result
 Usually the economic result of the session will be positive since very likely there will be several sales. However, that has not to be so: it is possible that several returns occur which surpass the sales or there can be money outs adding to that result.
